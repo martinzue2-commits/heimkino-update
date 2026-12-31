@@ -1,13 +1,9 @@
 {
-  "nummer": 10,
-  "name": "1.7.10",
-  "datei": "tv-app-88-1.7.10.apk",
-  "pruefsumme": "adfeb704a8fb252b6f4eadba24cfd6b6ed68a525d05df5a44fc3a2d4c27c6d06",
+  "nummer": 11,
+  "name": "1.7.11",
+  "datei": "tv-app-88-1.7.11.apk",
+  "pruefsumme": "9aba591fdcd83782b2244527b12bf519fd407742174361c846be529d16853fa0",
   "neu": [
-    "4K und UHD werden zuerst genommen",
-    "kompaktere Senderliste",
-    "Zuletzt gesehen leeren bei Filmen und Serien",
-    "deutsche Filmgruppen zuoberst",
-    "neues Logo"
+    "Live-TV: Schweiz, Deutschland und Österreich samt Gruppen zuoberst"
   ]
 }

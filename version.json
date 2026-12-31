@@ -1,13 +1,13 @@
 {
-  "nummer": 9,
-  "name": "1.6.9",
-  "datei": "tv-app-88-1.6.9.apk",
-  "pruefsumme": "deeebcd980a1339a126e1d06b270916ec8818cff6d61b15f681741dd9b9b2b13",
+  "nummer": 10,
+  "name": "1.7.10",
+  "datei": "tv-app-88-1.7.10.apk",
+  "pruefsumme": "adfeb704a8fb252b6f4eadba24cfd6b6ed68a525d05df5a44fc3a2d4c27c6d06",
   "neu": [
-    "Sender läuft klein weiter, wenn du zurückgehst",
-    "Quelle pro Sender fest wählbar",
-    "deutsche Filme und Serien zuoberst",
-    "gefüllter Stern bei Favoriten",
-    "blaues Logo"
+    "4K und UHD werden zuerst genommen",
+    "kompaktere Senderliste",
+    "Zuletzt gesehen leeren bei Filmen und Serien",
+    "deutsche Filmgruppen zuoberst",
+    "neues Logo"
   ]
 }

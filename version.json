@@ -1,9 +1,13 @@
 {
-  "nummer": 6,
-  "name": "1.3.6",
-  "datei": "heimkino-1.3.6.apk",
-  "pruefsumme": "a2b4cf5341858d237f37a239583cc38cb7a06f05c8c1a12c7ee7b77c45b6f756",
+  "nummer": 7,
+  "name": "1.4.7",
+  "datei": "tv-app-88-1.4.7.apk",
+  "pruefsumme": "a8a441794587aefa73a78a7b32f23d5e4c83a6b28b683023fa1b2afae4a37440",
   "neu": [
-    "Neue Versionen werden auch während der Nutzung gemeldet"
+    "Neuer Name und neues Logo",
+    "Hochformat beim Schauen, quer durch Kippen",
+    "modernere Farben",
+    "Zeichen für Sender mit mehreren Quellen",
+    "Suche in der Senderliste"
   ]
 }

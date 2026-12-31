@@ -1,12 +1,13 @@
 {
-  "nummer": 8,
-  "name": "1.5.8",
-  "datei": "tv-app-88-1.5.8.apk",
-  "pruefsumme": "f73ec1459eb993767d405442bc097b466364dd3bb5d201f8b875e08c4df9e659",
+  "nummer": 9,
+  "name": "1.6.9",
+  "datei": "tv-app-88-1.6.9.apk",
+  "pruefsumme": "deeebcd980a1339a126e1d06b270916ec8818cff6d61b15f681741dd9b9b2b13",
   "neu": [
-    "Helligkeitsregler",
-    "einstellbarer Puffer gegen Ruckeln",
-    "neues Drehsymbol",
-    "aufgeräumte Leiste"
+    "Sender läuft klein weiter, wenn du zurückgehst",
+    "Quelle pro Sender fest wählbar",
+    "deutsche Filme und Serien zuoberst",
+    "gefüllter Stern bei Favoriten",
+    "blaues Logo"
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "nummer": 5,
-  "name": "1.3.5",
-  "datei": "heimkino-1.3.5.apk",
-  "pruefsumme": "3434eb98e45a064d43f721786ab2a78d2d89538cfd26093b353d5e0a604cc236",
+  "nummer": 6,
+  "name": "1.3.6",
+  "datei": "heimkino-1.3.6.apk",
+  "pruefsumme": "a2b4cf5341858d237f37a239583cc38cb7a06f05c8c1a12c7ee7b77c45b6f756",
   "neu": [
-    "Erster Test des Update-Buttons"
+    "Neue Versionen werden auch während der Nutzung gemeldet"
   ]
 }

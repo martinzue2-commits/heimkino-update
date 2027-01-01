@@ -1,11 +1,11 @@
 {
-  "nummer": 15,
-  "name": "1.8.15",
-  "datei": "tv-app-88-1.8.15.apk",
-  "pruefsumme": "6f867b464b7ade42e0d1789ce36ec0e386bdfd026912f9a4b0222bd1492adc8c",
+  "nummer": 16,
+  "name": "1.9.16",
+  "datei": "tv-app-48-1.9.16.apk",
+  "pruefsumme": "38cc5d04975d14519c373072d7228f89f1f98d04112f738ac368bdffb2233c15",
   "neu": [
-    "Radiosuche: die Eingabe bleibt stehen",
-    "Favoriten als übersichtliche Liste",
-    "Listen nutzen fast die ganze Breite"
+    "Neuer Name: TV-APP 48",
+    "Geräte über das Internet abgleichen",
+    "kräftigeres Blau und mehr Kontrast"
   ]
 }

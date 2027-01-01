@@ -1,14 +1,12 @@
 {
-  "nummer": 18,
-  "name": "1.11.18",
-  "datei": "tv-app-48-1.11.18.apk",
-  "pruefsumme": "f688f46668e01f601fdf29ea528aff9e54bf08b027bf2fb305db1e3216c3fcc6",
+  "nummer": 19,
+  "name": "1.12.19",
+  "datei": "tv-app-48-1.12.19.apk",
+  "pruefsumme": "8ca946092055c81fe9aba20c81362763b45643210de395751dd05d183e4bba92",
   "neu": [
-    "Optionen aufgeräumt: sieben Karten zum Aufklappen",
-    "Sortieren: «App entscheidet», «Wie beim Anbieter» und «Von A bis Z»",
-    "Live-TV, Filme und Serien beginnen immer zuoberst",
-    "Neue Versionen erscheinen von selbst, ohne Neustart",
-    "Startseite: grössere Kacheln, ohne Lieblingssender",
-    "Geräte abgleichen: Einrichten mit direkten Knöpfen zu GitHub"
+    "Android-Box: Ansicht auf jeder Auflösung gleich gross",
+    "Android-Box: wird zuverlässiger als Fernseher erkannt",
+    "Player am Fernseher: alle Knöpfe in einer Reihe",
+    "Koppeln: Code direkt mit den Zifferntasten eingeben"
   ]
 }

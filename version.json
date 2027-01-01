@@ -1,12 +1,11 @@
 {
-  "nummer": 26,
-  "name": "1.17.26",
-  "datei": "tv-app-48-1.17.26.apk",
-  "pruefsumme": "b69786b81275c1cc5a434da2d221f72c422b3e2e0c320f9659c7238e743d589f",
+  "nummer": 27,
+  "name": "1.18.27",
+  "datei": "tv-app-48-1.18.27.apk",
+  "pruefsumme": "27ef66111a1b1bc31382c8787b4192d6c35f86ee9be6d0e2252da170a8a009ee",
   "neu": [
-    "Live-TV am Fernseher: zuerst kleines Bild, nochmals OK macht es gross",
-    "Filme und Serien: grosses Hintergrundbild, Sterne und Besetzung mit Foto",
-    "Trailer läuft direkt in der App",
-    "Abschaltbar: Optionen, Wiedergabe, Live-TV zuerst als kleines Bild"
+    "Live-TV am Fernseher: 16 Sender auf einmal, Liste über die ganze Höhe",
+    "Rollbalken zeigt, wie lange die Liste noch geht",
+    "Senderliste im Vollbild bleibt beim Umschalten offen, nochmals OK schliesst sie"
   ]
 }

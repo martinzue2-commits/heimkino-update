@@ -1,10 +1,11 @@
 {
-  "nummer": 38,
-  "name": "1.29.38",
-  "datei": "tv-app-48-1.29.38.apk",
-  "pruefsumme": "7ecad8d1ae87bd3df9d7c647791c5fc35e02ddd43f1d02662e9aa6efe4fea3cb",
+  "nummer": 39,
+  "name": "1.30.39",
+  "datei": "tv-app-48-1.30.39.apk",
+  "pruefsumme": "4169948f291cef5dcbff277dddae39bf249efa971331b97d4d4ed4135427d000",
   "neu": [
-    "Beim Laden bleibt «fertig» bei jedem Zugang kurz stehen",
-    "Unter Version und Updates kannst du die Installation aus der App dauerhaft erlauben"
+    "Am Fernseher zeigt ein kleines Schild, dass das Radio nach dem Verlassen der App weiterläuft",
+    "Die Radio-Anzeige von Android zeigt das Bild des Senders und führt zurück in die App",
+    "Kindersicherung: Die Knöpfe sagen jetzt klar, was sie tun"
   ]
 }

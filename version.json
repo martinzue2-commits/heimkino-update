@@ -1,11 +1,10 @@
 {
-  "nummer": 34,
-  "name": "1.25.34",
-  "datei": "tv-app-48-1.25.34.apk",
-  "pruefsumme": "8544d86b108597bad5939581073ad342f138f7bc55b099a930709ec2dc13b58e",
+  "nummer": 35,
+  "name": "1.26.35",
+  "datei": "tv-app-48-1.26.35.apk",
+  "pruefsumme": "072e8afc327a5baf5cb85c913a4cd9fc2ee8ab7b12edd8d89ec5e59aef5e1417",
   "neu": [
-    "Radio läuft weiter, wenn du die App verlässt oder das Handy sperrst",
-    "Steuerung in der Statusleiste und auf dem Sperrbildschirm",
-    "Abschaltbar unter Optionen, Wiedergabe"
+    "Spielt ein Radiosender nicht mehr, holt die App seine neue Adresse und startet ihn",
+    "Klare Meldung, wenn es einen Radiosender nicht mehr gibt"
   ]
 }

@@ -1,11 +1,10 @@
 {
-  "nummer": 21,
-  "name": "1.13.21",
-  "datei": "tv-app-48-1.13.21.apk",
-  "pruefsumme": "2ab9933c189a6e893b56d3a72ed1774837fb90637ce46d2de3c21513e5649605",
+  "nummer": 22,
+  "name": "1.14.22",
+  "datei": "tv-app-48-1.14.22.apk",
+  "pruefsumme": "f9d480bf7d5ac0017721edd030e711a074fb3c6bcc0826da7559a355765377a0",
   "neu": [
-    "Abgleich: bleibt nach erneutem Einrichten nicht mehr stehen",
-    "Abgleich: steht er still, hilft ein Knopf in den Optionen weiter",
-    "Beim Aktualisieren erscheint das neue Logo"
+    "Update und Optionen schon auf der ersten Seite, auch ohne Zugang",
+    "Koppeln: klare Anweisung, wenn am anderen Gerät etwas fehlt"
   ]
 }

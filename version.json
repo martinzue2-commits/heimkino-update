@@ -1,10 +1,11 @@
 {
-  "nummer": 35,
-  "name": "1.26.35",
-  "datei": "tv-app-48-1.26.35.apk",
-  "pruefsumme": "072e8afc327a5baf5cb85c913a4cd9fc2ee8ab7b12edd8d89ec5e59aef5e1417",
+  "nummer": 36,
+  "name": "1.27.36",
+  "datei": "tv-app-48-1.27.36.apk",
+  "pruefsumme": "dee76b948e66219a79e7499f41031f4046f2777ba62c3221ab61b26d80872194",
   "neu": [
-    "Spielt ein Radiosender nicht mehr, holt die App seine neue Adresse und startet ihn",
-    "Klare Meldung, wenn es einen Radiosender nicht mehr gibt"
+    "Nach «Jetzt aktualisieren» fragt Android nicht nochmals nach, ab Android 12",
+    "Beim Übertragen steht klar da, wenn ein Sender auf dem Fernseher nicht läuft",
+    "Der Knopf «Nochmals» ist wieder gut lesbar"
   ]
 }

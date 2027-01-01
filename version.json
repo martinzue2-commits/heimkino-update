@@ -1,11 +1,12 @@
 {
-  "nummer": 36,
-  "name": "1.27.36",
-  "datei": "tv-app-48-1.27.36.apk",
-  "pruefsumme": "dee76b948e66219a79e7499f41031f4046f2777ba62c3221ab61b26d80872194",
+  "nummer": 37,
+  "name": "1.28.37",
+  "datei": "tv-app-48-1.28.37.apk",
+  "pruefsumme": "eb4837faf0d796f3eb2dff3569d630384e1aeb39d87760efcc09fd82bc76caaa",
   "neu": [
-    "Nach «Jetzt aktualisieren» fragt Android nicht nochmals nach, ab Android 12",
-    "Beim Übertragen steht klar da, wenn ein Sender auf dem Fernseher nicht läuft",
-    "Der Knopf «Nochmals» ist wieder gut lesbar"
+    "Bei mehreren Zugängen siehst du sofort, was schon geladen ist, mit Fortschritt für jeden Zugang",
+    "Antwortet ein Zugang nicht, versucht es die App nach einer halben Stunde wieder, ohne dass du wartest",
+    "Kindersicherung: Gruppen ab 18 sind markiert und stehen zuoberst, mit einem Schalter für alle",
+    "Gruppen ab 18 werden besser erkannt und stehen ganz unten"
   ]
 }

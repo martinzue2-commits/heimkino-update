@@ -1,11 +1,10 @@
 {
-  "nummer": 32,
-  "name": "1.23.32",
-  "datei": "tv-app-48-1.23.32.apk",
-  "pruefsumme": "c7c3bac61b21545168d7446a7f25f760591650d87106f35c080701b3586aa9b5",
+  "nummer": 33,
+  "name": "1.24.33",
+  "datei": "tv-app-48-1.24.33.apk",
+  "pruefsumme": "68a4a52d0d47e54a774272b37bf814fc7e7c8cd908fb42a98ecd313f43322edd",
   "neu": [
-    "Radio nach Musikrichtung, zum Beispiel Hip-Hop, Rock oder Schlager",
-    "Radio läuft beim Zurückgehen weiter, auch am Fernseher",
-    "Favoriten lassen sich sortieren, von Hand oder nach Name"
+    "Radio am Handy: alle Musikrichtungen und Länder auf einen Blick",
+    "Mit Zurück kommst du von den Sendern zur Übersicht"
   ]
 }

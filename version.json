@@ -1,10 +1,11 @@
 {
-  "nummer": 33,
-  "name": "1.24.33",
-  "datei": "tv-app-48-1.24.33.apk",
-  "pruefsumme": "68a4a52d0d47e54a774272b37bf814fc7e7c8cd908fb42a98ecd313f43322edd",
+  "nummer": 34,
+  "name": "1.25.34",
+  "datei": "tv-app-48-1.25.34.apk",
+  "pruefsumme": "8544d86b108597bad5939581073ad342f138f7bc55b099a930709ec2dc13b58e",
   "neu": [
-    "Radio am Handy: alle Musikrichtungen und Länder auf einen Blick",
-    "Mit Zurück kommst du von den Sendern zur Übersicht"
+    "Radio läuft weiter, wenn du die App verlässt oder das Handy sperrst",
+    "Steuerung in der Statusleiste und auf dem Sperrbildschirm",
+    "Abschaltbar unter Optionen, Wiedergabe"
   ]
 }

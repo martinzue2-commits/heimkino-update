@@ -1,11 +1,12 @@
 {
-  "nummer": 30,
-  "name": "1.21.30",
-  "datei": "tv-app-48-1.21.30.apk",
-  "pruefsumme": "f2e4788c08862353008550916f9f394597b42296b47bb78d8355b278789cfa61",
+  "nummer": 31,
+  "name": "1.22.31",
+  "datei": "tv-app-48-1.22.31.apk",
+  "pruefsumme": "83e6c820b8a1a14ac0d7fe57589751c30e1e050c2a7a161f588570960c40e115",
   "neu": [
-    "Sender, Filme und Serien werden nur noch einmal in 24 Stunden geladen",
-    "Die App startet schneller und zeigt die Listen auch, wenn der Anbieter nicht antwortet",
-    "Neue Versionen werden einmal pro Stunde gesucht"
+    "Der Trailer ist wieder ganz im Bild, ohne Untertitel von YouTube",
+    "Der laufende Sender ist in der Liste markiert",
+    "Lange Namen laufen flüssig durch",
+    "Am Fernseher kann sich die App nach dem Aktualisieren selbst öffnen, einstellbar unter Optionen, Version und Updates"
   ]
 }

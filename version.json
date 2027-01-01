@@ -1,11 +1,12 @@
 {
-  "nummer": 27,
-  "name": "1.18.27",
-  "datei": "tv-app-48-1.18.27.apk",
-  "pruefsumme": "27ef66111a1b1bc31382c8787b4192d6c35f86ee9be6d0e2252da170a8a009ee",
+  "nummer": 28,
+  "name": "1.19.28",
+  "datei": "tv-app-48-1.19.28.apk",
+  "pruefsumme": "b8d089f57711d105aeafb89dcd91738ab16de3a486c714aabc816a803d4a5f2d",
   "neu": [
-    "Live-TV am Fernseher: 16 Sender auf einmal, Liste über die ganze Höhe",
-    "Rollbalken zeigt, wie lange die Liste noch geht",
-    "Senderliste im Vollbild bleibt beim Umschalten offen, nochmals OK schliesst sie"
+    "Live-TV: Sendernamen gut lesbar, Menü links ausgeblendet",
+    "Zu lange Namen laufen durch, wenn sie markiert sind",
+    "Trailer: läuft ruhiger und lädt kurz vor",
+    "Neu in den Optionen: Trailer in der YouTube-App öffnen"
   ]
 }

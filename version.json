@@ -1,9 +1,11 @@
 {
-  "nummer": 29,
-  "name": "1.20.29",
-  "datei": "tv-app-48-1.20.29.apk",
-  "pruefsumme": "27721f5a019b20b9bc3b212df110085ff1dc33b6832e4a1471d58f87e0e886a1",
+  "nummer": 30,
+  "name": "1.21.30",
+  "datei": "tv-app-48-1.21.30.apk",
+  "pruefsumme": "f2e4788c08862353008550916f9f394597b42296b47bb78d8355b278789cfa61",
   "neu": [
-    "Trailer am Fernseher wieder in Full HD"
+    "Sender, Filme und Serien werden nur noch einmal in 24 Stunden geladen",
+    "Die App startet schneller und zeigt die Listen auch, wenn der Anbieter nicht antwortet",
+    "Neue Versionen werden einmal pro Stunde gesucht"
   ]
 }

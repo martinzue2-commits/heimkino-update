@@ -1,12 +1,11 @@
 {
-  "nummer": 31,
-  "name": "1.22.31",
-  "datei": "tv-app-48-1.22.31.apk",
-  "pruefsumme": "83e6c820b8a1a14ac0d7fe57589751c30e1e050c2a7a161f588570960c40e115",
+  "nummer": 32,
+  "name": "1.23.32",
+  "datei": "tv-app-48-1.23.32.apk",
+  "pruefsumme": "c7c3bac61b21545168d7446a7f25f760591650d87106f35c080701b3586aa9b5",
   "neu": [
-    "Der Trailer ist wieder ganz im Bild, ohne Untertitel von YouTube",
-    "Der laufende Sender ist in der Liste markiert",
-    "Lange Namen laufen flüssig durch",
-    "Am Fernseher kann sich die App nach dem Aktualisieren selbst öffnen, einstellbar unter Optionen, Version und Updates"
+    "Radio nach Musikrichtung, zum Beispiel Hip-Hop, Rock oder Schlager",
+    "Radio läuft beim Zurückgehen weiter, auch am Fernseher",
+    "Favoriten lassen sich sortieren, von Hand oder nach Name"
   ]
 }

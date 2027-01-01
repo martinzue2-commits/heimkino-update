@@ -1,10 +1,11 @@
 {
-  "nummer": 22,
-  "name": "1.14.22",
-  "datei": "tv-app-48-1.14.22.apk",
-  "pruefsumme": "f9d480bf7d5ac0017721edd030e711a074fb3c6bcc0826da7559a355765377a0",
+  "nummer": 24,
+  "name": "1.15.24",
+  "datei": "tv-app-48-1.15.24.apk",
+  "pruefsumme": "e17b38f790be74f02b26d3ea0be7e5c026f024b4d30966c2bb08e16cc5c4c5db",
   "neu": [
-    "Update und Optionen schon auf der ersten Seite, auch ohne Zugang",
-    "Koppeln: klare Anweisung, wenn am anderen Gerät etwas fehlt"
+    "Fernseher: Eingabefenster mit Tastatur für alle Textfelder",
+    "Filme und Serien: Schauspieler, Regie und deutscher Trailer bei YouTube",
+    "Sprachsuche: Hilfe, wenn nichts verstanden wurde"
   ]
 }

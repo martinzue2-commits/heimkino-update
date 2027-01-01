@@ -1,11 +1,12 @@
 {
-  "nummer": 24,
-  "name": "1.15.24",
-  "datei": "tv-app-48-1.15.24.apk",
-  "pruefsumme": "e17b38f790be74f02b26d3ea0be7e5c026f024b4d30966c2bb08e16cc5c4c5db",
+  "nummer": 25,
+  "name": "1.16.25",
+  "datei": "tv-app-48-1.16.25.apk",
+  "pruefsumme": "16374f4122588622219605bdcb1661984674a3ddba3706a74783b428c2844522",
   "neu": [
-    "Fernseher: Eingabefenster mit Tastatur für alle Textfelder",
-    "Filme und Serien: Schauspieler, Regie und deutscher Trailer bei YouTube",
-    "Sprachsuche: Hilfe, wenn nichts verstanden wurde"
+    "Live-TV: Gruppen und Sender gleich breit, Karte mit Programm",
+    "Knopf «Letzter Sender»: zwischen zwei Sendern hin und her",
+    "Trailer: startet wenn möglich direkt auf Deutsch",
+    "Startseite ohne zuletzt gesehene Sender"
   ]
 }

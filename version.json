@@ -1,11 +1,11 @@
 {
-  "nummer": 16,
-  "name": "1.9.16",
-  "datei": "tv-app-48-1.9.16.apk",
-  "pruefsumme": "38cc5d04975d14519c373072d7228f89f1f98d04112f738ac368bdffb2233c15",
+  "nummer": 17,
+  "name": "1.10.17",
+  "datei": "tv-app-48-1.10.17.apk",
+  "pruefsumme": "accf5841382376abafffdd62b236f2cfa872e0f5c086abd0b66c5f6ad170abb6",
   "neu": [
-    "Neuer Name: TV-APP 48",
-    "Geräte über das Internet abgleichen",
-    "kräftigeres Blau und mehr Kontrast"
+    "Auf den Fernseher übertragen (Google Cast)",
+    "kleinere Kacheln auf der Startseite",
+    "Logo angepasst"
   ]
 }

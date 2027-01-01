@@ -1,11 +1,14 @@
 {
-  "nummer": 17,
-  "name": "1.10.17",
-  "datei": "tv-app-48-1.10.17.apk",
-  "pruefsumme": "accf5841382376abafffdd62b236f2cfa872e0f5c086abd0b66c5f6ad170abb6",
+  "nummer": 18,
+  "name": "1.11.18",
+  "datei": "tv-app-48-1.11.18.apk",
+  "pruefsumme": "f688f46668e01f601fdf29ea528aff9e54bf08b027bf2fb305db1e3216c3fcc6",
   "neu": [
-    "Auf den Fernseher übertragen (Google Cast)",
-    "kleinere Kacheln auf der Startseite",
-    "Logo angepasst"
+    "Optionen aufgeräumt: sieben Karten zum Aufklappen",
+    "Sortieren: «App entscheidet», «Wie beim Anbieter» und «Von A bis Z»",
+    "Live-TV, Filme und Serien beginnen immer zuoberst",
+    "Neue Versionen erscheinen von selbst, ohne Neustart",
+    "Startseite: grössere Kacheln, ohne Lieblingssender",
+    "Geräte abgleichen: Einrichten mit direkten Knöpfen zu GitHub"
   ]
 }

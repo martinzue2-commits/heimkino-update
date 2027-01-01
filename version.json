@@ -1,11 +1,11 @@
 {
-  "nummer": 14,
-  "name": "1.8.14",
-  "datei": "tv-app-88-1.8.14.apk",
-  "pruefsumme": "7cf330bd2eb1f0d8094ffed45ac98177fc3884662671cd741e547b666339a7bf",
+  "nummer": 15,
+  "name": "1.8.15",
+  "datei": "tv-app-88-1.8.15.apk",
+  "pruefsumme": "6f867b464b7ade42e0d1789ce36ec0e386bdfd026912f9a4b0222bd1492adc8c",
   "neu": [
-    "Suche in Live-TV, Filmen, Serien und im TV-Programm",
-    "Bildformate 16:9, 4:3, 14:9 und 21:9",
-    "kleinere Knöpfe beim Schauen, alles auf einen Blick"
+    "Radiosuche: die Eingabe bleibt stehen",
+    "Favoriten als übersichtliche Liste",
+    "Listen nutzen fast die ganze Breite"
   ]
 }

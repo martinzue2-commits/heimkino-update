@@ -1,12 +1,10 @@
 {
-  "nummer": 37,
-  "name": "1.28.37",
-  "datei": "tv-app-48-1.28.37.apk",
-  "pruefsumme": "eb4837faf0d796f3eb2dff3569d630384e1aeb39d87760efcc09fd82bc76caaa",
+  "nummer": 38,
+  "name": "1.29.38",
+  "datei": "tv-app-48-1.29.38.apk",
+  "pruefsumme": "7ecad8d1ae87bd3df9d7c647791c5fc35e02ddd43f1d02662e9aa6efe4fea3cb",
   "neu": [
-    "Bei mehreren Zugängen siehst du sofort, was schon geladen ist, mit Fortschritt für jeden Zugang",
-    "Antwortet ein Zugang nicht, versucht es die App nach einer halben Stunde wieder, ohne dass du wartest",
-    "Kindersicherung: Gruppen ab 18 sind markiert und stehen zuoberst, mit einem Schalter für alle",
-    "Gruppen ab 18 werden besser erkannt und stehen ganz unten"
+    "Beim Laden bleibt «fertig» bei jedem Zugang kurz stehen",
+    "Unter Version und Updates kannst du die Installation aus der App dauerhaft erlauben"
   ]
 }

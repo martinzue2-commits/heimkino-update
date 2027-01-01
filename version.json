@@ -1,12 +1,9 @@
 {
-  "nummer": 28,
-  "name": "1.19.28",
-  "datei": "tv-app-48-1.19.28.apk",
-  "pruefsumme": "b8d089f57711d105aeafb89dcd91738ab16de3a486c714aabc816a803d4a5f2d",
+  "nummer": 29,
+  "name": "1.20.29",
+  "datei": "tv-app-48-1.20.29.apk",
+  "pruefsumme": "27721f5a019b20b9bc3b212df110085ff1dc33b6832e4a1471d58f87e0e886a1",
   "neu": [
-    "Live-TV: Sendernamen gut lesbar, Menü links ausgeblendet",
-    "Zu lange Namen laufen durch, wenn sie markiert sind",
-    "Trailer: läuft ruhiger und lädt kurz vor",
-    "Neu in den Optionen: Trailer in der YouTube-App öffnen"
+    "Trailer am Fernseher wieder in Full HD"
   ]
 }

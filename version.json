@@ -1,12 +1,12 @@
 {
-  "nummer": 25,
-  "name": "1.16.25",
-  "datei": "tv-app-48-1.16.25.apk",
-  "pruefsumme": "16374f4122588622219605bdcb1661984674a3ddba3706a74783b428c2844522",
+  "nummer": 26,
+  "name": "1.17.26",
+  "datei": "tv-app-48-1.17.26.apk",
+  "pruefsumme": "b69786b81275c1cc5a434da2d221f72c422b3e2e0c320f9659c7238e743d589f",
   "neu": [
-    "Live-TV: Gruppen und Sender gleich breit, Karte mit Programm",
-    "Knopf «Letzter Sender»: zwischen zwei Sendern hin und her",
-    "Trailer: startet wenn möglich direkt auf Deutsch",
-    "Startseite ohne zuletzt gesehene Sender"
+    "Live-TV am Fernseher: zuerst kleines Bild, nochmals OK macht es gross",
+    "Filme und Serien: grosses Hintergrundbild, Sterne und Besetzung mit Foto",
+    "Trailer läuft direkt in der App",
+    "Abschaltbar: Optionen, Wiedergabe, Live-TV zuerst als kleines Bild"
   ]
 }

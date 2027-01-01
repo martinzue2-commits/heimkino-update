@@ -1,9 +1,11 @@
 {
-  "nummer": 12,
-  "name": "1.7.12",
-  "datei": "tv-app-88-1.7.12.apk",
-  "pruefsumme": "bbb069c66a54407ad2fc29bc9d4bdc6d15f6ca09d5fb7eb2051a2963832b883e",
+  "nummer": 14,
+  "name": "1.8.14",
+  "datei": "tv-app-88-1.8.14.apk",
+  "pruefsumme": "7cf330bd2eb1f0d8094ffed45ac98177fc3884662671cd741e547b666339a7bf",
   "neu": [
-    "Inhalte ab 18 stehen überall ganz am Schluss"
+    "Suche in Live-TV, Filmen, Serien und im TV-Programm",
+    "Bildformate 16:9, 4:3, 14:9 und 21:9",
+    "kleinere Knöpfe beim Schauen, alles auf einen Blick"
   ]
 }

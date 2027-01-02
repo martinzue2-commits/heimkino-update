@@ -1,9 +1,9 @@
 {
-  "nummer": 41,
-  "name": "1.32.41",
-  "datei": "tv-app-48-1.32.41.apk",
-  "pruefsumme": "9933d82d7f399dd73badbd0cd396f754aa8bd2ab2eb8abea235d8feec573abd1",
+  "nummer": 42,
+  "name": "1.33.42",
+  "datei": "tv-app-48-1.33.42.apk",
+  "pruefsumme": "358ca9232e58defcd94a4185ec60bb531e76061f82511775f808e8d8a35f19fa",
   "neu": [
-    "Die Suche nach Filmen und Serien startet ab dem zweiten Buchstaben, bei Sendern weiterhin ab dem ersten"
+    "Die Suche startet jetzt überall ab dem zweiten Buchstaben, auch bei Live-TV"
   ]
 }

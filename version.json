@@ -1,10 +1,10 @@
 {
-  "nummer": 48,
-  "name": "1.39.48",
-  "datei": "tv-app-48-1.39.48.apk",
-  "pruefsumme": "7db11806dc889f980ac568b519994025b14df20110061850753e3606e6e92a6f",
+  "nummer": 49,
+  "name": "1.40.49",
+  "datei": "tv-app-48-1.40.49.apk",
+  "pruefsumme": "d94c3eade3f681b75c6d27ec4122b5c6fc070b7f7a0c068585b4dc085cf1bcc4",
   "neu": [
-    "Die Auswahl beim Puffer erklärt jetzt, was «Automatisch», «Gross» und «Sehr gross» bedeuten",
-    "«Klein» gibt es nicht mehr, «Automatisch» startet gleich schnell"
+    "Der Puffer lässt sich für Live-TV und für Filme und Serien getrennt einstellen",
+    "Bei «Automatisch» startet jeder Sender immer wieder sofort, auch wenn er vorher gestockt hat"
   ]
 }

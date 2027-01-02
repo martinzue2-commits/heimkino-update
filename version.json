@@ -1,10 +1,9 @@
 {
-  "nummer": 44,
-  "name": "1.35.44",
-  "datei": "tv-app-48-1.35.44.apk",
-  "pruefsumme": "6382197d1c3c0d457a8e84f136ec795953b39ac270a57ac88fe5778459faa1a4",
+  "nummer": 45,
+  "name": "1.36.45",
+  "datei": "tv-app-48-1.36.45.apk",
+  "pruefsumme": "15eb1a2167e0b2476754a129aaf41fd44902faaec159e57c459aa0df64550344",
   "neu": [
-    "Das Bild dreht sich nur noch von selbst, wenn «Automatisch drehen» am Handy eingeschaltet ist",
-    "Der Drehknopf funktioniert weiterhin immer, auch bei gesperrter Drehung"
+    "Am Handy sind die Optionen jetzt unten rechts in der Leiste; die Suche öffnest du auf der Startseite"
   ]
 }

@@ -1,12 +1,10 @@
 {
-  "nummer": 43,
-  "name": "1.34.43",
-  "datei": "tv-app-48-1.34.43.apk",
-  "pruefsumme": "13d8ba142ae92cfddd4fb8b615fddbf7f58e60d909a3822ce3079aae50d61296",
+  "nummer": 44,
+  "name": "1.35.44",
+  "datei": "tv-app-48-1.35.44.apk",
+  "pruefsumme": "6382197d1c3c0d457a8e84f136ec795953b39ac270a57ac88fe5778459faa1a4",
   "neu": [
-    "Die Suche zeigt Filme und Serien mit grossen Covern",
-    "Inhalte ab 18 erscheinen nicht mehr in der Suche",
-    "Auf der Seite von Filmen und Serien steht, aus welchem Zugang sie kommen",
-    "Bei Sendern steht der Zugang im Menü mit den drei Punkten"
+    "Das Bild dreht sich nur noch von selbst, wenn «Automatisch drehen» am Handy eingeschaltet ist",
+    "Der Drehknopf funktioniert weiterhin immer, auch bei gesperrter Drehung"
   ]
 }

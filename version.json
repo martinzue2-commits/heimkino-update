@@ -1,9 +1,9 @@
 {
-  "nummer": 45,
-  "name": "1.36.45",
-  "datei": "tv-app-48-1.36.45.apk",
-  "pruefsumme": "15eb1a2167e0b2476754a129aaf41fd44902faaec159e57c459aa0df64550344",
+  "nummer": 46,
+  "name": "1.37.46",
+  "datei": "tv-app-48-1.37.46.apk",
+  "pruefsumme": "9ddf973dd43dd66b609f7c300abb35295376cc4965b89d7973ac94f57ccd170e",
   "neu": [
-    "Am Handy sind die Optionen jetzt unten rechts in der Leiste; die Suche öffnest du auf der Startseite"
+    "Filme und Serien laden bis zu 5 Minuten voraus statt 50 Sekunden, damit sie bei schwankendem Internet nicht stocken"
   ]
 }

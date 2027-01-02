@@ -1,11 +1,9 @@
 {
-  "nummer": 40,
-  "name": "1.31.40",
-  "datei": "tv-app-48-1.31.40.apk",
-  "pruefsumme": "e2d47152d3ac7abe59e2daa2cd667cac5c11706e9b7c1ff4503f2bb5bc31334b",
+  "nummer": 41,
+  "name": "1.32.41",
+  "datei": "tv-app-48-1.32.41.apk",
+  "pruefsumme": "9933d82d7f399dd73badbd0cd396f754aa8bd2ab2eb8abea235d8feec573abd1",
   "neu": [
-    "Die Suche zeigt schon ab dem ersten Buchstaben Treffer, am Handy und am Fernseher",
-    "Treffer, deren Name mit deiner Eingabe beginnt, stehen zuoberst",
-    "Am Fernseher ist das Eingabefeld schmal, damit du die Treffer beim Schreiben siehst"
+    "Die Suche nach Filmen und Serien startet ab dem zweiten Buchstaben, bei Sendern weiterhin ab dem ersten"
   ]
 }

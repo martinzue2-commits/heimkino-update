@@ -1,9 +1,12 @@
 {
-  "nummer": 42,
-  "name": "1.33.42",
-  "datei": "tv-app-48-1.33.42.apk",
-  "pruefsumme": "358ca9232e58defcd94a4185ec60bb531e76061f82511775f808e8d8a35f19fa",
+  "nummer": 43,
+  "name": "1.34.43",
+  "datei": "tv-app-48-1.34.43.apk",
+  "pruefsumme": "13d8ba142ae92cfddd4fb8b615fddbf7f58e60d909a3822ce3079aae50d61296",
   "neu": [
-    "Die Suche startet jetzt überall ab dem zweiten Buchstaben, auch bei Live-TV"
+    "Die Suche zeigt Filme und Serien mit grossen Covern",
+    "Inhalte ab 18 erscheinen nicht mehr in der Suche",
+    "Auf der Seite von Filmen und Serien steht, aus welchem Zugang sie kommen",
+    "Bei Sendern steht der Zugang im Menü mit den drei Punkten"
   ]
 }

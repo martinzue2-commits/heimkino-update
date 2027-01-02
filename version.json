@@ -1,9 +1,10 @@
 {
-  "nummer": 47,
-  "name": "1.38.47",
-  "datei": "tv-app-48-1.38.47.apk",
-  "pruefsumme": "efddf190daed638edb23ac035f6fd8b6e865d86555a277e7d90a167d7f19f34d",
+  "nummer": 48,
+  "name": "1.39.48",
+  "datei": "tv-app-48-1.39.48.apk",
+  "pruefsumme": "7db11806dc889f980ac568b519994025b14df20110061850753e3606e6e92a6f",
   "neu": [
-    "Filme und Serien laden wieder 50 Sekunden voraus, das schont den Arbeitsspeicher"
+    "Die Auswahl beim Puffer erklärt jetzt, was «Automatisch», «Gross» und «Sehr gross» bedeuten",
+    "«Klein» gibt es nicht mehr, «Automatisch» startet gleich schnell"
   ]
 }

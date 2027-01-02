@@ -1,11 +1,11 @@
 {
-  "nummer": 39,
-  "name": "1.30.39",
-  "datei": "tv-app-48-1.30.39.apk",
-  "pruefsumme": "4169948f291cef5dcbff277dddae39bf249efa971331b97d4d4ed4135427d000",
+  "nummer": 40,
+  "name": "1.31.40",
+  "datei": "tv-app-48-1.31.40.apk",
+  "pruefsumme": "e2d47152d3ac7abe59e2daa2cd667cac5c11706e9b7c1ff4503f2bb5bc31334b",
   "neu": [
-    "Am Fernseher zeigt ein kleines Schild, dass das Radio nach dem Verlassen der App weiterläuft",
-    "Die Radio-Anzeige von Android zeigt das Bild des Senders und führt zurück in die App",
-    "Kindersicherung: Die Knöpfe sagen jetzt klar, was sie tun"
+    "Die Suche zeigt schon ab dem ersten Buchstaben Treffer, am Handy und am Fernseher",
+    "Treffer, deren Name mit deiner Eingabe beginnt, stehen zuoberst",
+    "Am Fernseher ist das Eingabefeld schmal, damit du die Treffer beim Schreiben siehst"
   ]
 }
